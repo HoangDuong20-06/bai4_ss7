@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Chi tiết món ăn</h2>
+
+<p style="color:green" th:text="${success}"></p>
+
+<p><b>ID:</b> <span th:text="${food.id}"></span></p>
+<p><b>Tên:</b> <span th:text="${food.name}"></span></p>
+<p><b>Danh mục:</b> <span th:text="${food.category}"></span></p>
+<p><b>Giá:</b> <span th:text="${food.price}"></span></p>
+<p><b>Đường dẫn ảnh:</b> <span th:text="${food.imagePath}"></span></p>
+
+</body>
+</html>
